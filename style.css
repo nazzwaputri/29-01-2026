@@ -1,0 +1,46 @@
+/*selector tag html*/
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+}
+
+h1 {
+    color: rgb(0, 153, 255);
+    font-size: 12px;
+}
+
+p{
+    color: black;
+    text-transform: capitalize;
+    border-color: bisque;
+}
+
+/*class selector*/
+.red{
+    background-color: rgb(255, 68, 0);
+    font-size: 20px;
+}
+
+.tulisanmiring{
+    text-decoration: underline;
+}
+
+.blue{
+    background-color: rgb(0, 191, 255);
+    font-size: 20px;
+}
+
+.brown{
+    background-color: rgb(165, 89, 42);
+    font-size: 20px;
+}
+
+.black{
+    background-color: rgba(0, 0, 0, 0.759);
+}
+
+/*id selector*/
+#huruf-besar{
+    text-transform: uppercase;
+    border: 2px solid;
+}
